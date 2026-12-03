@@ -8,3 +8,7 @@ Rules for agentic development in every repo. Before changing this handbook, read
 
 ## Docs
 - Document only what the code can't show: platform behaviour, settings made in external UIs, decisions with their why, gotchas, runbooks. Link to source files instead of describing them.
+
+## Pull requests
+- Copilot reviews every PR automatically a few minutes after each push. After you push, wait for that review and handle every comment: fix it, or reply on its thread with the reason you won't.
+- Don't call the PR ready while a Copilot comment has neither.
